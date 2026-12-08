@@ -1,0 +1,13 @@
+{
+  "name": "paises-rp-backend",
+  "version": "1.0.0",
+  "description": "Servidor multijugador WebSocket y PostgreSQL para Paises RP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "ws": "^8.18.0"
+  }
+}
